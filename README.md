@@ -1,5 +1,4 @@
-# Serenity Spa - Feature Implementation Guide
-# Serenity Spa Booking System
+# Serenity Spa Booking System - Feature Implementation Guide
 
 A full-stack web application for managing spa bookings, invoices, and customer experiences. 
 
